@@ -1,195 +1,136 @@
 # Awesome-Payroll-Services
 
-## Top Payroll Services Ecosystem
-
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Managed Payroll, Tax Filing & Self-Hosted Payroll Engines*  
-
-**Last updated: March 2026**
-
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Payroll Services**. These tools calculate wages, withhold taxes, file returns, and manage benefits—spanning full-service payroll providers (ADP, Gusto, Paychex), PEO co-employment models (TriNet, Justworks), and open-source engines that handle country-specific statutory calculations.
-
-
-
-**Examples** include ADP, Paychex, Gusto, Rippling, Heartland Payroll, SurePayroll, OnPay, Patriot Software, TriNet, Justworks, and their open-source equivalents (the category leaders and notable projects).
-
-
-
-**Open-source emphasis**: This category has a **genuine open-source presence**, led by **Frappe HR** and **Horilla** for general HR/payroll, and **JantaHR** for India-specific statutory payroll with ready-to-upload filing artifacts . The gap versus SaaS is **multi-country filing and remittance**—no open-source project submits returns to tax authorities across jurisdictions or moves money on your behalf.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
-
-
-
-- **[ADP](https://www.adp.com/)**  
-
-  Global payroll and HR provider serving businesses from microbusinesses to enterprise. **Roll by ADP** starts at **$39/month + $5/employee** for AI-assisted payroll; **RUN Powered by ADP** is quote-based (third-party reports suggest Essential may start around **$79/month + $4/employee**, unconfirmed by ADP) . **ADP Global Payroll** covers **140+ countries** with consolidated reporting and local compliance . **Best for**: businesses wanting a provider that scales from first hires through global expansion.
-
-
-
-- **[Paychex](https://www.paychex.com/)**  
-
-  Payroll, HR, and benefits platform (Paychex Flex) with three packages—**Select, Pro, and Enterprise**—all **quote-based** . Includes payroll tax calculation, payment, and filing; time and attendance is an add-on across packages . **WISE** AI layer provides payroll/compliance insights and HR assistants . **Best for**: SMBs and mid-market businesses wanting bundled payroll and HR services.
-
-
-
-- **[Gusto](https://gusto.com/)**  
-
-  Payroll and HR platform with transparent pricing. **Simple plan at $0/month + $6/person/month**; **Plus plan** adds expenses, workforce cost reports, and more . Every plan includes **unlimited payroll runs** and tax filings/payments . Add-ons include state tax registration, global contractor payments (120+ countries), and Gusto Global EOR . **Best for**: SMBs wanting predictable per-employee pricing with unlimited payroll runs.
-
-
-
-- **[Rippling](https://www.rippling.com/)**  
-
-  Global payroll and HRIS with **starting at $8/user/month plus a $40/month base fee** . Runs payroll in **90 seconds**; automatically calculates and files federal, state, and local taxes . Integrates benefits administration with payroll to automate deductions . **Best for**: companies wanting payroll, HR, and benefits in one unified system.
-
-
-
-- **[SurePayroll](https://www.surepayroll.com/)**  
-
-  Paychex-backed payroll starting at **$29/month + $7/employee** . Includes unlimited payroll runs, free direct deposit, and W-2/1099 preparation . Add-ons include accounting integration ($4.99/month), timeclock ($5/month + $3/employee), and employment law support (from $30/month) . **Best for**: small businesses wanting a low base fee with predictable per-employee pricing.
-
-
-
-- **[OnPay](https://onpay.com/)**  
-
-  Full-service payroll starting at **$49/month + $6/employee** . Automates federal, state, and local tax filings and payments; includes paperless onboarding, unlimited pay runs, and accounting integrations . HR add-on at **$15 base + $2/worker**; time tracking at **$15 base + $4/worker** . **Best for**: small businesses wanting automated tax filing with affordable HR add-ons.
-
-
-
-- **[Patriot Software](https://www.patriotsoftware.com/)**  
-
-  Payroll with transparent flat-fee pricing. **Basic Payroll at $17/month + $4/worker** (you file taxes); **Full Service Payroll at $37/month + $5/worker** (Patriot files federal, state, and local taxes) . Multi-state filing adds **$12/month per additional state** . Unlimited payrolls; no per-worker fee in months when payroll isn't run . **Best for**: businesses wanting transparent pricing with the option to file taxes themselves or have Patriot handle it.
-
-
-
-- **[TriNet](https://www.trinet.com/)**  
-
-  PEO and ASO services with **flat per-employee-per-month admin fees** (never a percentage of payroll) . **TriNet PEO** includes co-employment, payroll/tax administration, HR expertise, benefits administration, and workers' comp . **TriNet HR Plus** offers ASO without co-employment . Medical/dental/vision premiums and payroll taxes are billed separately . **Best for**: businesses wanting PEO co-employment or ASO services with predictable admin fees.
-
-
-
-- **[Justworks](https://www.justworks.com/)**  
-
-  PEO and payroll services with transparent pricing. **Payroll plan at $8/month/employee + $50/month base fee**; **PEO Basic at $79/month/employee**; **PEO Plus at $124/month/employee** . PEO Basic includes compliance, HR consulting, 401(k), and 24/7 support; PEO Plus adds medical/dental/vision administration, HSA/FSA, and fertility benefits . Add-ons include time tracking ($8/month/employee) and international contractors ($39/month/contractor) . **Best for**: small teams wanting PEO benefits with transparent per-employee pricing.
-
-
-
-- **[Heartland Payroll](https://www.heartlandpayroll.com/)**  
-
-  Payroll services with **pricing available upon request** . Part of Global Payments; offers payroll processing, tax filing, and HR solutions. **Best for**: businesses wanting a full-service payroll provider with integrated payments.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Frappe HR](https://github.com/frappe/hrms)**  
-
-  Open-source HR and payroll platform (GPL-3.0) rated **best for comprehensive payroll management** in 2026 comparisons . Supports **multi-currency payroll**, additional salary management (bonuses, incentives, arrears, temporary deductions), and performance management . Connected accounting entries help finance reconcile salary expenses without manual exports . **Self-hosted free; managed cloud from $5/month for a single site** . **Best for**: organizations wanting comprehensive payroll with accounting integration.
-
-
-
-- **[Horilla](https://github.com/horilla/horilla-hr)**  
-
-  Open-source HRMS (LGPL-2.1) rated **best for unified HR platform** . Covers payroll alongside recruitment, attendance, leave, and performance . **MIT-licensed source code** gives developers room to modify payroll calculations and build company-specific reports . Self-hosted or managed cloud . **Best for**: businesses prioritizing everyday HR management alongside payroll.
-
-
-
-- **[JantaHR](https://github.com/devag7/jantahr)**  
-
-  Open-source HR and payroll for **India** (AGPL-3.0) for companies of ~10–200 people . Calculates **PF, ESI, TDS, professional tax, LWF, and labour-code wages**; prepares **EPF ECR, ESI contribution file, bank advice, and quarterly TDS extract**; tracks every statutory due date with challan numbers . **DPDP Act 2023** consent ledger and field-level encryption for PAN/Aadhaar/bank numbers . Self-host free on Supabase or use cloud (free up to 20 employees) . **Best for**: Indian SMBs wanting a complete self-hosted payroll platform with statutory filing artifacts.
-
-
-
-- **[PHP Payroll](https://github.com/)**  
-
-  Open-source payroll system (MIT) rated for businesses wanting **self-hosted payroll with commercial cloud option** . Strengths include attendance tracking and customizable payroll rules . **Best for**: businesses wanting an MIT-licensed payroll foundation they can modify.
-
-
-
-- **[Open HRMS](https://github.com/)**  
-
-  Open-source HRMS **built on Odoo** (LGPL-3.0 for the payroll module), rated for **modularity** . Organizations install only the modules they need; administrators define earnings, allowances, and deductions for different employee groups . Self-hosted; hosting costs depend on server and Odoo environment . **Best for**: organizations wanting modular payroll within an Odoo ERP.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **Akaunting** — Open-source accounting and payroll (PHP) with double-entry bookkeeping, payroll cycles, and payslip generation .
-
-- **lenve/vhr** — HR management system (Spring Boot + Vue) with salary management, role-based access control, and organizational hierarchies .
-
-
-
-**Frameworks for building custom systems**: For **comprehensive payroll with accounting integration**, **Frappe HR** connects salary expenses to ERPNext general ledger . For **unified HR + payroll**, **Horilla** covers recruitment, attendance, and performance alongside payroll . For **India statutory payroll with filing artifacts**, **JantaHR** prepares EPF ECR, ESI files, and TDS extracts . For **modular Odoo-based deployment**, **Open HRMS** lets you install only the payroll modules you need . **No open-source project files returns to tax authorities across multiple jurisdictions or remits payments**—those are commercial SaaS capabilities (Gusto, Rippling, ADP, TriNet).
-
-
-
-## How to Contribute
-
-
-
-1. Fork the repo.
-
-2. Add/edit entries in `README.md` (follow existing format).
-
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
-4. Submit PR with a short explanation.
-
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-
-- **Calculation engines vs. filing platforms are distinct**: Open-source projects (Frappe HR, Horilla, JantaHR) **calculate** payroll and generate filing artifacts. SaaS platforms (Gusto, Rippling, ADP, TriNet) **calculate, file, and remit**—they move money to tax authorities on your behalf . **No open-source project files returns or remits payments across jurisdictions.**
-
-- **Open-source payroll coverage is jurisdiction-specific**: **JantaHR** covers **India** . **Frappe HR** and **Horilla** are general-purpose with multi-currency support . Verify statutory compliance coverage for your specific country before relying on any open-source payroll engine for production.
-
-- **Pricing transparency varies significantly**: Gusto, Rippling, SurePayroll, OnPay, Patriot, and Justworks publish per-employee pricing . ADP and Paychex are **quote-based**—request itemized breakdowns including base fees, per-employee charges, add-ons, and contract terms . TriNet charges flat per-employee admin fees but medical premiums and taxes are separate .
-
-- **SaaS platforms assume compliance liability**: Gusto handles multi-state registration automatically . Rippling automatically calculates and files federal, state, and local taxes . TriNet's PEO includes payroll tax administration and workers' comp . Open-source projects do not assume this liability.
-
-
+[![Awesome](https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/jc4xtF58Ve)
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Payroll-Services?style=flat-square&logo=github&color=gold)](https://github.com/ishandutta2007/Awesome-Payroll-Services/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Payroll-Services?style=flat-square&logo=github&color=blue)](https://github.com/ishandutta2007/Awesome-Payroll-Services/network/members)
+[![License](https://img.shields.io/github/license/ishandutta2007/Awesome-Payroll-Services?style=flat-square&color=green)](LICENSE)
+[![Last Updated](https://img.shields.io/badge/Updated-March%202026-blue?style=flat-square)](https://github.com/ishandutta2007/Awesome-Payroll-Services/commits/main)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
+[![GitHub Followers](https://img.shields.io/github/followers/ishandutta2007?label=Follow&style=flat-square&logo=github)](https://github.com/ishandutta2007)
+
+![Awesome Payroll Services Banner](assets/banner.svg)
 
 ---
 
+## 📊 Sector Overview & Market Dynamics
 
+The **global payroll services market** is estimated at **$45–55 billion** (2024), projected to reach **$80+ billion by 2030** (CAGR ~9–11%). The sector is **moderately concentrated** at the enterprise tier (ADP, Paychex, Workday, SAP/SuccessFactors, Oracle dominate Fortune 500) but **highly fragmented** in the SMB/mid-market where 100+ providers compete on pricing transparency, UX, and vertical specialization. No single player commands >20% of total SMB payroll revenue—creating sustained opportunity for niche players (vertical SaaS, PEOs, global EORs) and open-source alternatives.
 
-**Made for payroll administrators, finance teams, and developers evaluating payroll services and self-hosted payroll infrastructure.**  
+---
 
-Let's be honest about the gap between open-source payroll engines and commercial filing platforms.
+## 🏢 SaaS/Hosted Platforms
+
+*Sorted by company size (revenue/valuation, descending). Pricing reflects starting tier; free tier shows trial/forever limits.*
+
+| 🏢 Company | 💰 Pricing (Starting Tier) | 🆓 Free Tier / Trial | 📈 Company Size (Revenue / Valuation) | 🎯 Best For |
+|------------|---------------------------|---------------------|--------------------------------------|-------------|
+| **[ADP](https://www.adp.com/)** | Roll: **$39/mo + $5/emp/mo**<br>RUN: ~**$79/mo + $4/emp/mo** (quote)<br>Global: **Quote-based** (140+ countries) | **30-day free trial** (Roll by ADP); demo for enterprise | **~$18.4B revenue** (FY2023)<br>Market cap: **~$100B+** | Businesses scaling from first hire to global operations; enterprise compliance |
+| **[Paychex](https://www.paychex.com/)** | Flex Select/Pro/Enterprise: **Quote-based** (est. $59–129/mo + $4–10/emp/mo) | **30-day free trial** | **~$5.2B revenue** (FY2023)<br>Market cap: **~$45B** | SMBs/mid-market wanting bundled payroll + HR + benefits |
+| **[Rippling](https://www.rippling.com/)** | **$40/mo base + $8/emp/mo** (payroll + HRIS + benefits) | **30-day free trial** (full platform) | **Valuation: ~$13.5B** (2023)<br>Revenue: **~$300M+** ARR | Unified payroll, HR, IT, and spend in one platform; 90-sec payroll runs |
+| **[Gusto](https://gusto.com/)** | Simple: **$0/mo + $6/emp/mo**<br>Plus: **$40/mo + $9/emp/mo**<br>Premium: **$80/mo + $12/emp/mo** | **1-month free trial** (all plans, unlimited payroll runs) | **Valuation: ~$10B** (2021)<br>Revenue: **~$500M+** ARR | SMBs wanting transparent per-emp pricing, unlimited runs, 120+ country contractor pay |
+| **[TriNet](https://www.trinet.com/)** | PEO: **Flat per-emp/mo admin fee** (est. $100–150/emp/mo)<br>HR Plus (ASO): **Quote-based** | **Demo only** (no free trial) | **~$4.8B revenue** (2023)<br>Market cap: **~$7B** | Companies wanting PEO co-employment or ASO with predictable flat admin fees |
+| **[Justworks](https://www.justworks.com/)** | Payroll: **$50/mo + $8/emp/mo**<br>PEO Basic: **$79/emp/mo**<br>PEO Plus: **$124/emp/mo** | **30-day free trial** (Payroll plan) | **Valuation: ~$1.5B** (2021)<br>Revenue: **~$200M+** ARR | Small teams wanting PEO benefits with transparent per-emp pricing |
+| **[SurePayroll](https://www.surepayroll.com/)** (Paychex) | **$29.99/mo + $7/emp/mo** | **30-day free trial** | Part of **Paychex** (~$5.2B revenue) | Small businesses wanting low base fee + predictable per-emp pricing |
+| **[OnPay](https://onpay.com/)** | **$49/mo + $6/emp/mo** (full-service, all filings included) | **30-day free trial** | **Private** (~$50M+ revenue est.) | SMBs wanting automated tax filing + affordable HR/time add-ons |
+| **[Patriot Software](https://www.patriotsoftware.com/)** | Basic (self-file): **$17/mo + $4/emp/mo**<br>Full Service: **$37/mo + $5/emp/mo** | **30-day free trial** | **Private** (~$100M+ revenue est.) | Businesses wanting transparent flat-fee + choice to self-file or full-service |
+| **[Heartland Payroll](https://www.heartlandpayroll.com/)** (Global Payments) | **Quote-based** | **Demo only** (no free trial) | Part of **Global Payments** (~$9B revenue) | Businesses wanting integrated payments + payroll from single provider |
+
+> **💡 Key Pricing Notes:**  
+> - **Quote-based** (ADP RUN, Paychex, TriNet ASO, Heartland): Request itemized breakdowns—base fees, per-emp charges, add-ons, contract terms, and implementation fees.  
+> - **Per-employee pricing** (Gusto, Rippling, Justworks, OnPay, Patriot, SurePayroll): Multiply by headcount; most include unlimited payroll runs.  
+> - **PEO vs. ASO**: PEO (TriNet, Justworks PEO) = co-employment, provider assumes tax liability. ASO (TriNet HR Plus, Rippling) = you remain employer of record.  
+> - **Global/Contractor**: Gusto (120+ countries), Rippling (90+), Deel/Remote/Oyster (EOR specialists) charge **$29–$599/emp/mo** for international.
+
+---
+
+## 🔓 Open-Source GitHub Projects
+
+*Sorted by GitHub stars (descending). Star badges link to stargazers pages.*
+
+| ⭐ Stars | 📦 Project | 📝 Description | 🏷️ License | 🌐 Best For |
+|---------|------------|----------------|-------------|-------------|
+| [![lenve/vhr Stars](https://img.shields.io/github/stars/lenve/vhr?style=social)](https://github.com/lenve/vhr/stargazers) | **[lenve/vhr](https://github.com/lenve/vhr)** | Spring Boot + Vue HR management system with salary management, role-based access, organizational hierarchies, attendance, leave, and performance. | MIT | Java/JVM shops wanting a full-featured, extensible HRMS foundation |
+| [![akaunting/akaunting Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social)](https://github.com/akaunting/akaunting/stargazers) | **[akaunting/akaunting](https://github.com/akaunting/akaunting)** | PHP/Laravel open-source accounting + payroll with double-entry bookkeeping, invoicing, US payroll, inventory, bank feeds. Desktop app with built-in multi-user Server Edition. | GPL-3.0 | Businesses wanting QuickBooks alternative with integrated payroll + accounting |
+| [![frappe/hrms Stars](https://img.shields.io/github/stars/frappe/hrms?style=social)](https://github.com/frappe/hrms/stargazers) | **[Frappe HR](https://github.com/frappe/hrms)** | Comprehensive HR/payroll (GPL-3.0) with multi-currency payroll, additional salary components (bonuses, arrears), performance management, and ERPNext accounting integration. Cloud from $5/mo. | GPL-3.0 | Orgs needing deep payroll + accounting integration; multi-country operations |
+| [![ever-co/gauzy Stars](https://img.shields.io/github/stars/ever-co/gauzy?style=social)](https://github.com/ever-co/gauzy/stargazers) | **[Gauzy](https://github.com/ever-co/gauzy)** | Open Business Management Platform (ERP/CRM/HRM/ATS/PM) — modular, TypeScript/Node.js/PostgreSQL, supports payroll, hiring, projects, CRM, invoicing. | AGPL-3.0 | Companies wanting a single extensible platform for HR, payroll, CRM, and projects |
+| [![horilla/horilla-hr Stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social)](https://github.com/horilla/horilla-hr/stargazers) | **[Horilla](https://github.com/horilla/horilla-hr)** | LGPL-2.1 HRMS covering payroll, recruitment, attendance, leave, performance. MIT-licensed source for payroll calc modifications. Self-hosted or managed cloud. | LGPL-2.1 | Teams prioritizing everyday HR management alongside payroll; customization freedom |
+| [![VonHoltenCodes/SlowBooks-Pro-2026 Stars](https://img.shields.io/github/stars/VonHoltenCodes/SlowBooks-Pro-2026?style=social)](https://github.com/VonHoltenCodes/SlowBooks-Pro-2026/stargazers) | **[SlowBooks Pro 2026](https://github.com/VonHoltenCodes/SlowBooks-Pro-2026)** | Free, source-available desktop accounting (Python) with double-entry, invoicing, **US payroll**, inventory, bank feeds, multi-user server edition (no Docker). | Custom (source-available) | Small businesses wanting QuickBooks replacement with built-in US payroll, fully local |
+| [![yarsa/nepal-compliance Stars](https://img.shields.io/github/stars/yarsa/nepal-compliance?style=social)](https://github.com/yarsa/nepal-compliance/stargazers) | **[Nepal Compliance](https://github.com/yarsa/nepal-compliance)** | ERPNext-based ERP for Nepal with HR, payroll & accounting compliance (SSF, CIT, TDS, PF). Built on Frappe. | GPL-3.0 | Nepalese organizations needing local statutory payroll compliance |
+| [![Payroll-Engine/PayrollEngine Stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social)](https://github.com/Payroll-Engine/PayrollEngine/stargazers) | **[PayrollEngine](https://github.com/Payroll-Engine/PayrollEngine)** | Regulation-driven payroll framework — multi-tenant, multi-country, API-first, no-code/low-code automation, test-driven. .NET/Core. | MIT | Dev teams building custom multi-country payroll engines with regulatory compliance |
+| [![highoncarbs/Hafta Stars](https://img.shields.io/github/stars/highoncarbs/Hafta?style=social)](https://github.com/highoncarbs/Hafta/stargazers) | **[Hafta](https://github.com/highoncarbs/Hafta)** | Payroll management with employee profiling, attendance monitoring, payslip generation. Modern stack. | MIT | Lightweight payroll + attendance for small teams |
+| [![OCA/payroll Stars](https://img.shields.io/github/stars/OCA/payroll?style=social)](https://github.com/OCA/payroll/stargazers) | **[OCA/payroll](https://github.com/OCA/payroll)** | Odoo Community Association payroll modules — modular, install only what you need, define earnings/allowances/deductions per employee group. | LGPL-3.0 | Orgs already on Odoo wanting modular payroll within ERP |
+| [![devag7/jantahr Stars](https://img.shields.io/github/stars/devag7/jantahr?style=social)](https://github.com/devag7/jantahr/stargazers) | **[JantaHR](https://github.com/devag7/jantahr)** | **India-specific** HR/payroll (AGPL-3.0) for 10–200 emp. Calculates PF, ESI, TDS, professional tax, LWF, labour-code wages. Generates EPF ECR, ESI files, bank advice, quarterly TDS extracts. DPDP Act 2023 consent ledger + field-level encryption. Free on Supabase (cloud free ≤20 emp). | AGPL-3.0 | **Indian SMBs** needing complete self-hosted payroll with statutory filing artifacts |
+
+### 🎯 Additional Strong Open-Source Options
+
+| ⭐ Stars | Project | Description | Best For |
+|---------|---------|-------------|----------|
+| [![ahmed-fawzy99/hr-management-system Stars](https://img.shields.io/github/stars/ahmed-fawzy99/hr-management-system?style=social)](https://github.com/ahmed-fawzy99/hr-management-system/stargazers) | **[ahmed-fawzy99/hr-management-system](https://github.com/ahmed-fawzy99/hr-management-system)** | Complete HR system: employees, payrolls, calendar, attendance, org structure. | End-to-end HR + payroll self-hosted |
+| [![MOHONA678/employee-management-system Stars](https://img.shields.io/github/stars/MOHONA678/employee-management-system?style=social)](https://github.com/MOHONA678/employee-management-system/stargazers) | **[MOHONA678/employee-management-system](https://github.com/MOHONA678/employee-management-system)** | Staff management, profile management, leave tracking, attendance, payroll. | Lightweight employee + payroll management |
+| [![notrinos/NotrinosERP Stars](https://img.shields.io/github/stars/notrinos/NotrinosERP?style=social)](https://github.com/notrinos/NotrinosERP/stargazers) | **[NotrinosERP](https://github.com/notrinos/NotrinosERP)** | PHP/MySQL ERP with CRM, Sales, Purchasing, Warehousing, Manufacturing, Payroll & HR. Multi-user, multi-currency, multi-language, multi-level approval. | Full ERP with integrated payroll |
+| [![LinxHQ/linxbooks Stars](https://img.shields.io/github/stars/LinxHQ/linxbooks?style=social)](https://github.com/LinxHQ/linxbooks/stargazers) | **[LinxHQ/linxbooks](https://github.com/LinxHQ/linxbooks)** | Open-source accounting (PHP) with customers, invoices, quotations, bills, expenses, **payrolls**, reports. | Accounting-first with payroll module |
+| [![Devnawjesh/hr-payroll Stars](https://img.shields.io/github/stars/Devnawjesh/hr-payroll?style=social)](https://github.com/Devnawjesh/hr-payroll/stargazers) | **[Devnawjesh/hr-payroll](https://github.com/Devnawjesh/hr-payroll)** | PHP/Laravel HRM for office/employee management with payroll. | Laravel teams needing HR + payroll foundation |
+| [![MusheAbdulHakim/Smarthr-hr-payroll-project-employee-management-System Stars](https://img.shields.io/github/stars/MusheAbdulHakim/Smarthr-hr-payroll-project-employee-management-System?style=social)](https://github.com/MusheAbdulHakim/Smarthr-hr-payroll-project-employee-management-System/stargazers) | **[SmartHR](https://github.com/MusheAbdulHakim/Smarthr-hr-payroll-project-employee-management-System)** | PHP/MySQL smart HR management with payroll. | Simple PHP-based HR + payroll |
+
+> **⚠️ Critical Distinction — Calculation vs. Filing**  
+> **Open-source** (Frappe HR, Horilla, JantaHR, etc.): **Calculate** payroll, generate payslips, prepare *filing artifacts* (EPF ECR, ESI files, TDS extracts, bank advice). **You** file returns and remit payments.  
+> **SaaS** (Gusto, Rippling, ADP, TriNet, Justworks): **Calculate, file, and remit** — they move money to tax authorities on your behalf and assume compliance liability.  
+> **No open-source project files returns or remits payments across multiple jurisdictions.** For multi-country filing/remittance, you need a commercial EOR/payroll provider (Deel, Remote, Oyster, Rippling Global, Gusto Global, ADP Global).
+
+> **🌍 Jurisdiction Coverage**  
+> - **India**: JantaHR (PF, ESI, TDS, PT, LWF, labour codes)  
+> - **US**: Akaunting, SlowBooks Pro, Frappe HR (multi-state via ERPNext localization)  
+> - **Nepal**: Nepal Compliance (SSF, CIT, TDS, PF)  
+> - **General/Multi-currency**: Frappe HR, Horilla, Gauzy, PayrollEngine  
+> - **Odoo ecosystem**: OCA/payroll, Open HRMS  
+> *Verify statutory compliance for your specific country before production use.*
+
+---
+
+## 🛠️ How to Contribute
+
+1. **Fork** the repo 🍴
+2. **Add/edit entries** in `README.md` (follow existing table format)
+3. **Include**: Name, link, 1–2 sentence description, pricing (specific tiers), free trial/forever limits, company size (revenue/valuation), SaaS or open-source
+4. **Submit PR** with a short explanation 📝
+
+⭐ **Star the repo** if you find it useful!
+
+---
+
+## 📜 Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement. 📋
+- **Calculation engines vs. filing platforms are distinct**: Open-source projects **calculate** payroll and generate filing artifacts. SaaS platforms **calculate, file, and remit** — they move money to tax authorities on your behalf. **No open-source project files returns or remits payments across jurisdictions.** ⚖️
+- **Open-source payroll coverage is jurisdiction-specific**: JantaHR → **India** • Frappe HR/Horilla → General-purpose multi-currency • Nepal Compliance → **Nepal**. Verify statutory compliance for your country. 🌍
+- **Pricing transparency varies**: Gusto, Rippling, SurePayroll, OnPay, Patriot, Justworks publish per-employee pricing. ADP, Paychex, TriNet ASO, Heartland are **quote-based** — request itemized breakdowns. TriNet PEO charges flat per-emp admin fees; medical premiums and taxes billed separately. 💰
+- **SaaS platforms assume compliance liability**: Gusto handles multi-state registration automatically. Rippling auto-calculates/files federal, state, local taxes. TriNet PEO includes payroll tax admin + workers' comp. Open-source projects do not assume this liability. 🛡️
+
+---
+
+## 🤝 Support
+
+Thank you for using **Awesome-Payroll-Services**! 🙏
+
+If this list helped you evaluate payroll providers or discover open-source alternatives, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** to customize for your team
+- 🔗 **Sharing** with colleagues evaluating payroll/HRMS
+- ☕ **Buying a coffee** to sustain curation efforts
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-pink?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Payroll-Services&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Payroll-Services&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Payroll-Services&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Payroll-Services&type=date&legend=top-left)
+
+---
+
+**Made for payroll administrators, finance teams, and developers evaluating payroll services and self-hosted payroll infrastructure.** 💼
+
+*Let's be honest about the gap between open-source payroll engines and commercial filing platforms.*
