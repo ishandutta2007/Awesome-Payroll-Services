@@ -2,7 +2,7 @@
 
 [![Awesome](https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/jc4xtF58Ve)
-[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Payroll-Services?style=flat-square&logo=github&color=gold)](https://github.com/ishandutta2007/Awesome-Payroll-Services/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Payroll-Services?style=flat-square&logo=github&color=gold)](https://github.com/ishandutta2007/Awesome-Payroll-Services/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Payroll-Services?style=flat-square&logo=github&color=blue)](https://github.com/ishandutta2007/Awesome-Payroll-Services/network/members)
 [![License](https://img.shields.io/github/license/ishandutta2007/Awesome-Payroll-Services?style=flat-square&color=green)](LICENSE)
 [![Last Updated](https://img.shields.io/badge/Updated-March%202026-blue?style=flat-square)](https://github.com/ishandutta2007/Awesome-Payroll-Services/commits/main)
@@ -46,9 +46,9 @@ The **global payroll services market** is estimated at **$45–55 billion** (202
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Star badges link to stargazers pages.*
+*Sorted by GitHub_Stars (descending). Stars_Badges link to stargazers pages.*
 
-| ⭐ Stars | 📦 Project | 📝 Description | 🏷️ License | 🌐 Best For |
+| ⭐ GitHub_Stars | 📦 Project | 📝 Description | 🏷️ License | 🌐 Best For |
 |---------|------------|----------------|-------------|-------------|
 | [![lenve/vhr Stars](https://img.shields.io/github/stars/lenve/vhr?style=social)](https://github.com/lenve/vhr/stargazers) | **[lenve/vhr](https://github.com/lenve/vhr)** | Spring Boot + Vue HR management system with salary management, role-based access, organizational hierarchies, attendance, leave, and performance. | MIT | Java/JVM shops wanting a full-featured, extensible HRMS foundation |
 | [![akaunting/akaunting Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social)](https://github.com/akaunting/akaunting/stargazers) | **[akaunting/akaunting](https://github.com/akaunting/akaunting)** | PHP/Laravel open-source accounting + payroll with double-entry bookkeeping, invoicing, US payroll, inventory, bank feeds. Desktop app with built-in multi-user Server Edition. | GPL-3.0 | Businesses wanting QuickBooks alternative with integrated payroll + accounting |
@@ -64,7 +64,7 @@ The **global payroll services market** is estimated at **$45–55 billion** (202
 
 ### 🎯 Additional Strong Open-Source Options
 
-| ⭐ Stars | Project | Description | Best For |
+| ⭐ GitHub_Stars | Project | Description | Best For |
 |---------|---------|-------------|----------|
 | [![ahmed-fawzy99/hr-management-system Stars](https://img.shields.io/github/stars/ahmed-fawzy99/hr-management-system?style=social)](https://github.com/ahmed-fawzy99/hr-management-system/stargazers) | **[ahmed-fawzy99/hr-management-system](https://github.com/ahmed-fawzy99/hr-management-system)** | Complete HR system: employees, payrolls, calendar, attendance, org structure. | End-to-end HR + payroll self-hosted |
 | [![MOHONA678/employee-management-system Stars](https://img.shields.io/github/stars/MOHONA678/employee-management-system?style=social)](https://github.com/MOHONA678/employee-management-system/stargazers) | **[MOHONA678/employee-management-system](https://github.com/MOHONA678/employee-management-system)** | Staff management, profile management, leave tracking, attendance, payroll. | Lightweight employee + payroll management |
